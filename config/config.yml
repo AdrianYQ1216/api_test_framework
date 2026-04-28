@@ -1,0 +1,31 @@
+# 项目全局配置
+ws:
+  url: "ws://www.baidu.com/ws?token="   # 示例地址，改为真实地址
+  heartbeat_interval: 5
+  reconnect_delay: 2
+  code: ""
+  reconnect_times: 5
+
+http:
+  base_url: "https://api.baidu.com/API"
+  base_timeout: 5
+  channel: "API"
+  apiKey: ""
+
+
+load:
+  user_count: 10
+  spawn_rate: 10
+  duration: 600
+
+# 事件概率
+event:
+  event_1: 1
+
+logging:
+  config_file: "config/logging.yaml"
+
+default_headers:
+  accept: "application/json"
+  content-type: "application/json"
+
